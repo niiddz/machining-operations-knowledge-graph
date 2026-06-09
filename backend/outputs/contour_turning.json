@@ -1,0 +1,46 @@
+{
+  "operation": "contour turning",
+  "parameters": {
+    "feed rate": [
+      "['slower feed rates improve surface finish']"
+    ],
+    "surface finish": [
+      "['Ra 0.1 µm']",
+      "['Ra no greater than 32 µ in. over 0.125 inches', 'Rz no greater than 160 µ in. over 0.75 inches']",
+      "['Ra 1.6 0.8 µm standard', 'Ra 0.4 µm or better precision']"
+    ],
+    "coolant": [
+      "['coolant flow contributes to surface stability']"
+    ],
+    "machining strategy": [
+      "['finishing passes with sharp tools', 'continuous tool engagement', 'optimized step-overs']",
+      "['slow feed speeds provide smoother finishes', 'faster speeds provide rougher finishes']",
+      "['controlled low-force cutting', 'stress-relief cycles', 'vibration-assisted machining', 'adaptive toolpath control', 'pre-machining treatments', 'smart machining software with automatic feed rate and cutting force adjustment', 'piezoelectric vibration damping systems']"
+    ],
+    "other parameters": [
+      "['AI-powered tool wear monitoring', 'high-durability tool coatings (PVD/CVD)', 'real-time tool wear compensation']",
+      "['tool sharpness and corner radius', 'machine rigidity', 'spindle condition', 'chip evacuation', 'material machinability and thermal behavior']",
+      "['cutting tool wear can affect surface finish']"
+    ],
+    "spindle speed": [
+      "['above 40,000 RPM']"
+    ],
+    "depth of cut": [
+      "['shallow cutting depths provide smoother finishes', 'deeper cuts provide rougher finishes']"
+    ]
+  },
+  "tools": [
+    "cutting tools with high-durability PVD/CVD coatings",
+    "sharp tools",
+    "CNC Machine",
+    "Carbide Cutting Tool"
+  ],
+  "gd_t": [
+    "lay direction is parallel to the drawing plane of view where the symbol appears"
+  ],
+  "tolerances": [
+    "Ra ≤ 32 µ in.",
+    "Rz ≤ 160 µ in.",
+    "deformation of 0.002 in 6 aluminum plate due to internal stress relaxation"
+  ]
+}

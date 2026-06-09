@@ -1,0 +1,302 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Segoe UI', sans-serif;
+  background:#eef2f7;
+  color:#1e293b;
+}
+
+/* =========================
+   APP
+========================= */
+
+.app{
+  width:100%;
+  min-height:100vh;
+  padding:28px;
+  max-width:1400px;
+  margin:auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+  text-align:center;
+  margin-bottom:32px;
+  padding-top:10px;
+}
+
+.header h1{
+  font-size:42px;
+  font-weight:700;
+  color:#0f172a;
+  margin-bottom:10px;
+  letter-spacing:-1px;
+}
+
+.header p{
+  font-size:17px;
+  color:#64748b;
+  font-weight:500;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-container{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  margin-bottom:35px;
+}
+
+.search-box{
+  width:100%;
+  max-width:1100px;
+  display:flex;
+  background:#ffffff;
+  border-radius:14px;
+  overflow:hidden;
+  border:1px solid #dbe4ee;
+  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+}
+
+.search-box input{
+  flex:1;
+  border:none;
+  outline:none;
+  padding:18px 22px;
+  font-size:17px;
+  background:white;
+  color:#334155;
+}
+
+.search-box input::placeholder{
+  color:#94a3b8;
+}
+
+.search-box button{
+  width:130px;
+  border:none;
+  background:#2563eb;
+  color:white;
+  font-size:17px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s ease;
+}
+
+.search-box button:hover{
+  background:#1d4ed8;
+}
+
+/* =========================
+   RESULT SECTION
+========================= */
+
+.result-section{
+  width:100%;
+}
+
+.result-header{
+  margin-bottom:18px;
+}
+
+.result-header h2{
+  font-size:32px;
+  color:#0f172a;
+  margin-bottom:6px;
+  font-weight:700;
+}
+
+.result-header p{
+  font-size:16px;
+  color:#64748b;
+}
+
+/* =========================
+   TABLE CONTAINER
+========================= */
+
+.table-wrapper{
+  background:white;
+  border-radius:18px;
+  overflow:hidden;
+  border:1px solid #dbe4ee;
+  box-shadow:0 6px 20px rgba(15,23,42,0.05);
+}
+
+/* =========================
+   TABLE
+========================= */
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+thead{
+  background:#1e40af;
+}
+
+thead th{
+  background:#1e40af;
+  color:#ffffff !important;
+  text-align:left;
+  padding:18px;
+  font-size:16px;
+  font-weight:600;
+}
+
+thead tr th{
+  color:#ffffff !important;
+}
+
+tbody td{
+  padding:18px;
+  font-size:15px;
+  line-height:1.6;
+  border-bottom:1px solid #e2e8f0;
+  color:#334155;
+  vertical-align:top;
+  font-weight:500;
+}
+
+tbody tr{
+  transition:0.2s ease;
+}
+
+tbody tr:hover{
+  background:#f8fafc;
+}
+
+/* =========================
+   COLUMN WIDTHS
+========================= */
+
+.category-column{
+  width:14%;
+  font-weight:500;
+  color:#334155;
+}
+
+.name-column{
+  width:18%;
+  font-weight:500;
+  color:#334155;
+}
+
+.description-column{
+  width:28%;
+  color:#334155;
+}
+
+.value-column{
+  width:40%;
+  word-break:break-word;
+  color:#334155;
+}
+
+/* =========================
+   EMPTY MESSAGE
+========================= */
+
+.empty-message{
+  padding:90px 20px;
+  text-align:center;
+  color:#64748b;
+}
+
+.empty-message h3{
+  font-size:34px;
+  margin-bottom:10px;
+  color:#334155;
+}
+
+.empty-message p{
+  font-size:17px;
+}
+
+/* =========================
+   LOADING
+========================= */
+
+.loading{
+  padding:70px;
+  text-align:center;
+  font-size:22px;
+  color:#2563eb;
+  font-weight:600;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+  .app{
+    padding:18px;
+  }
+
+  .header h1{
+    font-size:28px;
+  }
+
+  .header p{
+    font-size:14px;
+  }
+
+  .search-box{
+    flex-direction:column;
+  }
+
+  .search-box input{
+    padding:16px;
+    font-size:15px;
+  }
+
+  .search-box button{
+    width:100%;
+    height:52px;
+    font-size:15px;
+  }
+
+  .result-header h2{
+    font-size:24px;
+  }
+
+  .result-header p{
+    font-size:14px;
+  }
+
+  thead th{
+    font-size:13px;
+    padding:12px;
+  }
+
+  tbody td{
+    font-size:12px;
+    padding:12px;
+  }
+
+  .empty-message h3{
+    font-size:24px;
+  }
+
+  .empty-message p{
+    font-size:14px;
+  }
+
+}
+.category-column{
+  font-weight:700;
+  color:#1e40af;
+}
